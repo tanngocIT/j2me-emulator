@@ -1,0 +1,20 @@
+# Electron app (Node.js)
+electron-app/node_modules/
+electron-app/dist/
+electron-app/out/
+electron-app/npm-debug.log
+electron-app/yarn-error.log
+
+# Java project
+java-core/bin/
+java-core/lib/*.jar
+*.class
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.iml
